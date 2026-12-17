@@ -1,7 +1,7 @@
 import { Locator, Page } from "@playwright/test";
 import { BasePage } from "./BasePage";
 
-// Single event page: details, ticket quantity and the booking form.
+// Single event page details, ticket quantity and the booking form.
 export class EventDetailsPage extends BasePage {
   readonly ticketCount: Locator;
   readonly plusButton: Locator;

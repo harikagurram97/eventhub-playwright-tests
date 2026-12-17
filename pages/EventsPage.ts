@@ -14,7 +14,6 @@ export class EventsPage extends BasePage {
     super(page);
     this.heading = page.getByRole("heading", { name: "Upcoming Events" });
     this.searchInput = page.getByPlaceholder("Search events, venues…");
-    // Role-based: the old ".w-full" CSS class locators broke whenever layout classes changed.
     this.categorySelect = page.getByRole("combobox").nth(0);
     this.citySelect = page.getByRole("combobox").nth(1);
     this.eventCards = page.getByTestId("event-card");

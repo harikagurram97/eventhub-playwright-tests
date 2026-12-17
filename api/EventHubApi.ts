@@ -1,7 +1,6 @@
 import { APIRequestContext, APIResponse } from "@playwright/test";
 import { CreateBookingRequest, User } from "../test-data/types";
 
-// API object: keeps the endpoints in one place, the same way page objects keep locators.
 export class EventHubApi {
   private readonly request: APIRequestContext;
   private readonly apiUrl: string;
@@ -45,7 +44,6 @@ export class EventHubApi {
     });
   }
 
-  // Cleanup helper: deletes a booking by its reference, ignoring ones already gone.
   async deleteBookingByRef(bookingRef: string): Promise<void> {
     const response = await this.getBookingByRef(bookingRef);
     if (!response.ok()) return;
